@@ -1,4 +1,3 @@
-# Overview
 This is an Arduino library for communicating with XBees in API mode, with support for both Series 1 (802.15.4) and Series 2 (ZB Pro/ZNet). This library Includes support for the majority of packet types, including: TX/RX, AT Command, Remote AT, I/O Samples and Modem Status.
 
 **Note**: This software requires API mode, by setting AP=2. If you are using Series 2 XBee, you'll need to install API Firmware with [X-CTU](http://www.digi.com/support/productdetail?pid=3352&osvid=57&type=utilities) (Series 2 are manufactured with with AT firmware), then set AP=2. This software will not work correctly with AP=1 Refer to [XBeeConfiguration](http://code.google.com/p/xbee-api/wiki/XBeeConfiguration) and [WhyApiMode](http://code.google.com/p/xbee-api/wiki/WhyApiMode) for more info.
