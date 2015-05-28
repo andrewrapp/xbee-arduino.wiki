@@ -65,7 +65,7 @@ To use this library your XBee must be configured in API mode (AP=2). Take a look
 Not using Arduino? It should be easy to port this library to any microcontroller that supports C++ and serial available/read/write/flush. The only other dependency is the millis() function for milliseconds.
 
 # Support
-Please report any bugs on the Issue Tracker.
+Please report any bugs on the [Issue Tracker](https://github.com/andrewrapp/xbee-arduino/issues).
 
 # Questions/Feedback
 Questions about this project should be posted to http://groups.google.com/group/xbee-api?pli=1 Be sure to provide as much detail as possible (e.g. what radios s1 or s2, firmware versions, configuration and code).
