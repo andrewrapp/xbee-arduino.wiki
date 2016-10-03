@@ -165,3 +165,10 @@ Then check the error code to get more information. Error codes are as follows:
 ```
 
 These are defined in ```XBee.h```
+
+
+#### Troubleshooting
+
+##### Programmable xBee unit
+
+Sometimes, you have bought a programmable xBee without knowing. These xBee units look like normal xBee units but have an additional microcontroller. In order to act like a normal xBee, the letter "B" has to be sent to them at startup with 9600 baud to disable the onboard app. Carefully check the part number of your xBee if you are having serial communication issues.
