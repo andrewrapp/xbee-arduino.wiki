@@ -11,7 +11,7 @@ Create a new sketch. At the top of the sketch import the XBee library
 Then, before setup and loop functions, create an XBee object. The XBee object provides functions for sending and receiving packets.
 
 ```
-XBee xbee = XBee()
+XBee xbee = XBee();
 ```
 
 In the setup function, start the serial port to use the XBee and call the setSerial function, for example:
